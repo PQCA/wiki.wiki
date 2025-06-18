@@ -4,6 +4,7 @@
   - [Post Quantum Cryptography Alliance(PQCA) Wiki](Home#Post-Quantum-Cryptography-Alliance(PQCA)-Wiki)
   - [⛱ PQCA Umbrella Projects](Home#pqca-umbrella-projects)
   - [🏘️ PQCA Working Group](Home#pqca-working-group)
+- [📨 Socials](Home#socials)
 
 
 ## [[Getting Involved]]
