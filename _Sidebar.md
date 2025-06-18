@@ -16,7 +16,7 @@
 
 ## [[PQCA Mentorship Program]]
 
-## [[Survey]]
+## [[Surveys]]
 
 ## [[Meetups]]
 
