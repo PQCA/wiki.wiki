@@ -1,9 +1,9 @@
 # Table of Contents
 
 ## [[Home]]
-  - [[Home#Post Quantum Cryptography Alliance(PQCA) Wiki]]
-  - [[⛱ PQCA Umbrella Projects]]
-  - [[🏘️ PQCA Working Group]]
+  - [Post Quantum Cryptography Alliance(PQCA) Wiki](Home#Post-Quantum-Cryptography-Alliance(PQCA)-Wiki)
+  - [⛱ PQCA Umbrella Projects](Home#pqca-umbrella-projects)
+  - [🏘️ PQCA Working Group](Home#pqca-working-group)
 
 
 ## [[Getting Involved]]
