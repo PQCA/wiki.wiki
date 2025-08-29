@@ -1,9 +1,9 @@
 # PQCA Mentorship Program
 
 ## Table of Contents
-- [Program Description](#program-description)
-- [Benefits for Mentees](#benefits-for-mentees)
-- [Benefits for Mentors](#benefits-for-mentors)
+- [Program Overview](#program-overview)
+- [Benefits for Mentees](#for-mentees)
+- [Benefits for Mentors](#for-mentors)
 - [2025 Fall Mentorship Details](#2025-fall-mentorship-details)
 - [2025 Fall Program Schedule](#2025-fall-program-schedule)
 - [Mentee Stipend](#mentee-stipend)
