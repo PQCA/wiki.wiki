@@ -60,7 +60,7 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 ## Program Timeline
 
 ![2025 Fall Mentorship Program Timeline]
-<img width="1650" height="1275" alt="Fall 2025 Mentorship Program Timeline" src="https://github.com/user-attachments/assets/163b937c-7c8a-4b53-a356-8c33a865aeac" />
+<img width="800" height="500" alt="Fall 2025 Mentorship Program Timeline" src="https://github.com/user-attachments/assets/163b937c-7c8a-4b53-a356-8c33a865aeac" />
 
 
 ---
