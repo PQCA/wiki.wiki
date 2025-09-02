@@ -49,7 +49,7 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 | **Phase**                            | **Dates**                | **Details**                            |
 | ---------------------------------- | ------------------------ | ------------------------------------- |
 | Onboarding with Mentor            | September 1–5            | Review materials & develop project plan |
-| Project Working Period           | September 8 – Nov 30     | ~10–15 hours/week expected            |
+| Project Working Period           | September 8 – Nov 30     | ~30 hours/week expected            |
 | Midterm Evaluation & Report      | October 13–17            | Mentors to submit evaluations            |
 | Final Evaluation & Report| November 24–28           | Mentors to submit evaluations            |
 
