@@ -26,8 +26,8 @@ Have a look at the [Project Lifecycle](https://github.com/PQCA/TAC/blob/gh-pages
 # 📨 Want to know more?
 - If you're looking for the main PQCA website, visit:[https://pqca.org/](https://pqca.org/).
 - [LFX Insights](https://insights.linuxfoundation.org/project/pqca) of PQCA
-- [Linkedin]((https://www.linkedin.com/company/post-quantum-cryptography-alliance))
-- [X/Twitter]((https://x.com/PQCAorg))
+- [Linkedin](https://www.linkedin.com/company/post-quantum-cryptography-alliance)
+- [X/Twitter](https://x.com/PQCAorg)
 
 **To get started**, jump to the Table of contents or specific section using the navigation menu on the right.
 
