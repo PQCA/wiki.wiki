@@ -8,7 +8,7 @@ We also encourage you to sign up for a mailing list, join a project & working gr
 
 
 
-- Sign up for the PQCA’s [Mailing List](https://lists.pqca.org/g/main/subgroups).
+- Sign up for the [Mailing List](https://lists.pqca.org/g/main/subgroups).
 - Follow the work on [GitHub](https://github.com/pqca).
 - Connect with us on [Discord](https://discord.com/invite/xyVnwzfg5R).
 - Attend a community [Meeting](https://pqca.org/calendar/).
