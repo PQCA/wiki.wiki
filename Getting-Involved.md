@@ -10,4 +10,5 @@ We encourage you to sign up for a mailing list, join a project & working group, 
 - Follow the work on [GitHub.](https://github.com/pqca)
 - Connect with us on [Discord](https://discord.com/invite/xyVnwzfg5R).
 - Attend a community [Meeting](https://pqca.org/calendar/).
-- Join us as a [Member.](https://enrollment.lfx.linuxfoundation.org/?project=pqca)
+- Join us as a [Member](https://enrollment.lfx.linuxfoundation.org/?project=pqca).
+- Follow us on [LinkedIn](https://www.linkedin.com/company/post-quantum-cryptography-alliance).
