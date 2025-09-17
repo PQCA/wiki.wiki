@@ -1,10 +1,11 @@
-# **Post-Quantum Cryptography Alliance \- Outreach Committee Meetings**
+# **Outreach Committee Meetings**
 
  
 
-* [**Join the meeting**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92453011007?password=626051d6-2291-447a-ba8d-86f1e761496f) - > Join us on the 1st Wednesday of every month at 10:00am PT. This meeting is open to the public.
-* [**PQCA Meeting Calendar**](https://pqca.org/calendar/)  
-* [**Discord Server**](https://discord.gg/pqca)
+* [**Join the meeting**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92453011007?password=626051d6-2291-447a-ba8d-86f1e761496f) - > 1st Wednesday of every month at 10:00am PT. This meeting is open to the public.
+* [**Meeting Calendar**](https://pqca.org/calendar/)  
+* Subscribe to the [**Outreach Committee Mailing List**](https://lists.pqca.org/g/outreach-committee) 
+* Connect with us on [**Discord**](https://discord.gg/pqca)
 
 ---
 
