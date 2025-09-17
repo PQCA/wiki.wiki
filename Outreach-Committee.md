@@ -3,8 +3,8 @@
  
 
 * [**Join the meeting**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92453011007?password=626051d6-2291-447a-ba8d-86f1e761496f) - > 1st Wednesday of every month at 10:00am PT. This meeting is open to the public.
-* [**Meeting Calendar**](https://pqca.org/calendar/)  
-* Subscribe to the [**Outreach Committee Mailing List**](https://lists.pqca.org/g/outreach-committee) 
+* Subscribe to the [**Outreach Committee Mailing List**](https://lists.pqca.org/g/outreach-committee)
+* View the PQCA [**Community Calendar**](https://pqca.org/calendar/)  
 * Connect with us on [**Discord**](https://discord.gg/pqca)
 
 ---
