@@ -20,7 +20,7 @@
 | Date | Slides | Recording | Notes |
 | ----- | ----- | ----- | ----- |
 | Wednesday, October 1, 2025 |  |  | CANCELLED |
-| Wednesday September 17, 2025 | [**View Slides**](https://docs.google.com/presentation/d/1FasVGdQgc1iCOxhmuYbMbReCWKjJJMX5snPMnGq5j-k/edit?usp=sharing) | [**View Recording**](https://zoom.us/rec/share/W7upv0cK2VF8AidW0qpqh0-77f_2y-L70AEnlP01oHlMr_v9saS2cICyCKhHkoZV.yVyJIwRTNeq28TCg) |  |
+| Wednesday September 17, 2025 | [**View Slides**](https://docs.google.com/presentation/d/1FasVGdQgc1iCOxhmuYbMbReCWKjJJMX5snPMnGq5j-k/edit?usp=sharing) | [**View Recording**](https://zoom.us/rec/play/HbbsAlUtbDz8xyGKqXYXvur__n84tDHwtgEoFIQ2---CFdbLNTizwUoqgjn6AMC2F5Ihmc7AW9rAbl93.RhcDz9dMw-5j8t8r?eagerLoadZvaPages=sidemenu.billing.plan_management&accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2FmMnDlTQklTV6QDGBRD7Mmh4PUZcoPKToxeDSlrIyI_4CqwmHaItmBpFBtfELawM.xwb4qWXUURFMqXx3&autoplay=true&startTime=1758128604000) |  |
 
 ---
 
