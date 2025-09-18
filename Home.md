@@ -11,7 +11,7 @@ All of these projects are open, so feel free to get involved with anything that 
 
 Have a look at the [Project Lifecycle](https://github.com/PQCA/TAC/blob/gh-pages/Processes/Project_Lifecycle.md) for more information.
 
-| Project | Description | Lifecycle State |
+| Project | Description | Lifecycle Stage |
 |--------|-------------|-----------------|
 |<a href="https://github.com/open-quantum-safe"> <img src="https://github.com/user-attachments/assets/4b50f614-3ec1-4b94-afb6-f9aec8047053" width="100"/> </a> <br> <a href="https://github.com/open-quantum-safe"> <strong>Open Quantum Safe (OQS)</strong> </a> | The Open Quantum Safe (OQS) project is an open-source initiative that supports the development and prototyping of [quantum-resistant cryptography](https://openquantumsafe.org/post-quantum-crypto.html). <br><br> | *Research* |
 |<a href="https://github.com/pq-code-package"> <img src="https://github.com/user-attachments/assets/07fdbeb2-3ffe-481b-85db-59e6a294f820" width="100"/> </a> <br> <a href="https://github.com/pq-code-package"> <strong>PQ Code Package</strong> </a> | The PQ Code Package project is a collection of open-source efforts aiming to build high-assurance software implementations of standards-track post-quantum cryptography algorithms. | *Labs* |
