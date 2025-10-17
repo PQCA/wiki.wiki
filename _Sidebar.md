@@ -13,7 +13,7 @@
 
 ## [[Outreach Committee]]
 
-## [PQCA Blogs](PQCA-Blogs)
+## [PQCA Blog](PQCA-Blog)
 
 ## [[PQCA Mentorship Program]]
 
