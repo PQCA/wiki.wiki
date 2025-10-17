@@ -1,5 +1,3 @@
-# PQCA Blogs
-
 - **Explore the [PQCA Blog](https://pqca.org/blog/):** Read insights, tutorials, and updates from project maintainers, researchers, and community contributors.  
 - **Contribute a Post:** Have something to share? [Submit your blog here](https://form.asana.com/?k=CZt-jGD_z2Pi5Z_BJRX8_g&d=9283783873717) — we welcome contributions from across the PQC community.
 
