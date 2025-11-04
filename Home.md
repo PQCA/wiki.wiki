@@ -1,5 +1,5 @@
 
-# <img src="https://github.com/PQCA/artwork/blob/main/pqca%20logos/PNG%20PQCA%20Logos/pqca-icon-color.png?raw=true" alt="PQCA Logo" width="40"/>  Post-Quantum Cryptography Alliance(PQCA) Wiki
+# <img src="https://github.com/PQCA/artwork/blob/main/pqca%20logos/PNG%20PQCA%20Logos/pqca-icon-color.png?raw=true" alt="PQCA Logo" width="40"/>  Post-Quantum Cryptography Alliance (PQCA) Wiki
 
 Welcome to the PQCA wiki — the central knowledge hub for all activities, discussions, and deliverables under the Post Quantum Cryptography Alliance. We welcome participation from individuals, academia, industry, and government, provided they follow our Code of Conduct in all community spaces whether online or offline.
 
