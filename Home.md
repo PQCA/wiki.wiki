@@ -25,7 +25,7 @@ Have a look at the [Project Lifecycle](https://github.com/PQCA/TAC/blob/gh-pages
 | **WG-Tooling**  | PQCA Tooling Working Group has made significant progress in improving tooling for post-quantum cryptography. Its primary focus has been on advancing tools for Cryptographic Bill of Materials (CBOMs), a standardized format for representing cryptographic assets. The WG believes CBOMs will play a critical role in quantum-safe migration and beyond, providing transparency and visibility into cryptographic usage. The PQCA Tooling Working Group is open to the community & meets every other Tuesday from 4:00 PM - 5:00 PM Pacific Time. **[Join the Meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/98725376446?password=d52eaea9-8b4c-4f95-835c-9025825fe1b5)** |
 
 # Want to know more?
-- [PQCA Website](https://pqca.org/).
+- [PQCA Website](https://pqca.org/)
 - [PQCA LFX Insights](https://insights.linuxfoundation.org/project/pqca)
 - [LinkedIn](https://www.linkedin.com/company/post-quantum-cryptography-alliance)
 - [X/Twitter](https://x.com/PQCAorg)
