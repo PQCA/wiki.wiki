@@ -6,7 +6,7 @@ Welcome to the PQCA wiki — the central knowledge hub for all activities, discu
 PQCA seeks to address cryptographic security challenges posed by quantum computing by producing high-assurance software implementations of standardized algorithms and supporting the continued development and standardization of new post-quantum algorithms with software for evaluation and prototyping.
 
 
-# ⛱ PQCA Umbrella Projects
+# PQCA Umbrella Projects
 All of these projects are open, so feel free to get involved with anything that looks interesting. 
 
 Have a look at the [Project Lifecycle](https://github.com/PQCA/TAC/blob/gh-pages/Processes/Project_Lifecycle.md) for more information.
@@ -19,12 +19,12 @@ Have a look at the [Project Lifecycle](https://github.com/PQCA/TAC/blob/gh-pages
 
 > **Host your project**: PQCA provides a neutral home and wants to engage and host various technical projects to support its objectives. **[Contact Us](https://pqca.org/contact/)**
 
-# 🏘️ PQCA Working Group
+# PQCA Working Group
 | WG              | Description | 
 |-----------------|-------------|
 | **WG-Tooling**  | PQCA Tooling Working Group has made significant progress in improving tooling for post-quantum cryptography. Its primary focus has been on advancing tools for Cryptographic Bill of Materials (CBOMs), a standardized format for representing cryptographic assets. The WG believes CBOMs will play a critical role in quantum-safe migration and beyond, providing transparency and visibility into cryptographic usage. The PQCA Tooling Working Group is open to the community & meets every other Tuesday from 4:00 PM - 5:00 PM Pacific Time. **[Join the Meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/98725376446?password=d52eaea9-8b4c-4f95-835c-9025825fe1b5)** |
 
-# 📨 Want to know more?
+# Want to know more?
 - [PQCA Website](https://pqca.org/).
 - [PQCA LFX Insights](https://insights.linuxfoundation.org/project/pqca)
 - [LinkedIn](https://www.linkedin.com/company/post-quantum-cryptography-alliance)
