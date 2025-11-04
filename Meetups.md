@@ -1,2 +1,0 @@
-- Offline meetups info
-- online meetups info
