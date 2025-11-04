@@ -16,9 +16,3 @@
 ## [PQCA Blog](PQCA-Blog)
 
 ## [[PQCA Mentorship Program]]
-
-## [[Surveys]]
-
-## [[Meetups]]
-
-## [[Videos]]
