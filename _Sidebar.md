@@ -13,7 +13,9 @@
 
 ## [[Outreach Committee]]
 
-## [PQCA Blog](PQCA-Blog)
+## [[PQCA Blog]]
+
+## [[PQCA Webinars]]
 
 ## [[PQCA Mentorship Program]]
 
