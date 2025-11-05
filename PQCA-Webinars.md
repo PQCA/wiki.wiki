@@ -55,7 +55,7 @@ All content must be educational and vendor-neutral. Marketing pitches or closed-
 
 * **Visuals:** Slides or demos are strongly encouraged
 
-* **Open Source Focus:** All tools or technologies presented must be open source
+* **Open Source Focus:** All tools or technologies presented ideally are open-source focused
 
 * **Code of Conduct:** All webinars must adhere to the Linux Foundation [Code of Conduct](http://linuxfoundation.org/code-of-conduct)
 
