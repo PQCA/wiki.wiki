@@ -25,7 +25,7 @@ PQCA provides a neutral home and wants to engage and host various technical proj
 - [PQCA LFX Insights](https://insights.linuxfoundation.org/collection/post-quantum-cryptography-alliance)
 - [LinkedIn](https://www.linkedin.com/company/post-quantum-cryptography-alliance)
 - [X/Twitter](https://x.com/PQCAorg)
-- [Discord] (https://discord.pqca.org/)
+- [Discord](https://discord.pqca.org/)
 
 **To get started**, jump to the Table of contents or specific section using the navigation menu on the right.
 
