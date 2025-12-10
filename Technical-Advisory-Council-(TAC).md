@@ -6,4 +6,4 @@ The PQCA [Technical Advisory Council](https://pqca.org/about/technical-advisory-
 
 * [Join the meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/98559442147?password=5e9d28b7-97d4-4628-9087-5f359dbf3d80) - Every other Wednesday; 7:00-8:00 AM PT
 * [PQCA Meeting Calendar](https://pqca.org/calendar/)
-* [Discord Server](https://discord.gg/pqca)
+* [Discord Server](https://discord.pqca.org/)
