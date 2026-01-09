@@ -4,9 +4,10 @@
 - [Program Overview](#program-overview)
 - [Benefits for Mentees](#for-mentees)
 - [Benefits for Mentors](#for-mentors)
-- [2025 Fall Mentorship Details](#2025-fall-mentorship-details)
-- [2025 Fall Program Schedule](#2025-fall-program-schedule)
+- [2026 Summer Mentorship Timeline](#2026-summer-mentorship-timeline)
+- [2026 Summer Program Schedule](#2026-summer-program-schedule)
 - [Mentee Stipend](#mentee-stipend)
+- [Past Mentorships](#past-mentorships)
 - [Questions](#questions)
 
 ## Program Overview
@@ -36,30 +37,31 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 
 ---
 
-## 2025 Fall Mentorship Details
 
-**Projects:**
-- [Contributing to the first stable release of mldsa-native](https://mentorship.lfx.linuxfoundation.org/project/4202ff8f-c683-497b-8d06-d801d02943f0)
-- [Enhancing Constant-Time Analysis Tooling in liboqs](https://mentorship.lfx.linuxfoundation.org/project/aad7822e-9ae8-402d-aeb0-2663a6bd8039)
+## 2026 Summer Mentorship Timeline
+
+### CALL FOR MENTORS
+- February 2 - March 13: Community members submit mentorship project proposals
+- March 16 - March 27: Mentorship project proposal review by Technical Advisory Council (mentors or proposal submitters may be asked to clarify or address questions raised by the TAC)
+
+### APPLICATION PROCESS
+- March 30 - May 8: Mentee application period on [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/)
+- May 11 - May 22: Mentee application review and applicant interview
+- May 25 - May 29: Selected mentee notifications
 
 ---
 
-## 2025 Fall Program Schedule
+## 2026 Summer Program Schedule
 
 | **Phase**                            | **Dates**                | **Details**                            |
 | ---------------------------------- | ------------------------ | ------------------------------------- |
-| Onboarding with Mentor            | September 1–5            | Review materials & develop project plan |
-| Project Working Period           | September 8 – Nov 30     | ~30 hours/week expected            |
-| Midterm Evaluation & Report      | October 13–17            | Mentors to submit evaluations            |
-| Final Evaluation & Report| November 24–28           | Mentors to submit evaluations            |
+| Onboarding with Mentor            | June 1–5            | Review materials & develop project plan |
+| Project Working Period           | June 8 – August 28    | ~30 hours/week expected            |
+| Midterm Evaluation     | July 13–17            | Mentors to submit evaluations            |
+| Final Evaluation | August 24–28           | Mentors to submit evaluations            |
+| Blog Post Submission | August 28 - September 11          | Mentees and/or mentors to submit blog post about experience         |
 
 > *Note: Program dates are subject to change.*
-
----
-
-## Program Timeline
-
-<img width="830" height="500" alt="timeline" src="https://github.com/user-attachments/assets/84baf65b-156c-43bd-9a9b-18f11c4438de" />
 
 ---
 
@@ -68,6 +70,15 @@ Eligible mentees may receive a stipend, calculated using a [tiered structure](ht
 
 1. **Midterm Payment** – Provided satisfactory progress is shown during evaluations
 2. **Final Payment** – Upon successful project completion, as confirmed by mentors and program staff
+
+---
+## Past Mentorships
+**2026 Winter Mentorship Project _(currently in progress)_:**
+- [mldsa-native and mlkem-native](https://mentorship.lfx.linuxfoundation.org/project/4c012eae-8e43-46d3-a27b-6805dcc4e261)
+
+**2025 Fall Mentorship Projects:**
+- [Contributing to the first stable release of mldsa-native](https://mentorship.lfx.linuxfoundation.org/project/4202ff8f-c683-497b-8d06-d801d02943f0) - [Read Mentee Blog Post](https://pqca.org/blog/2026/lfx-mentorship-contributing-to-the-first-release-of-mldsa-native/)
+- [Enhancing Constant-Time Analysis Tooling in liboqs](https://mentorship.lfx.linuxfoundation.org/project/aad7822e-9ae8-402d-aeb0-2663a6bd8039)
 
 ---
 
