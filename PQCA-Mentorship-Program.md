@@ -19,9 +19,9 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 
 ---
 
-## Benefits
+## Benefits & Resources
 
-### For Mentees
+### Benefits for Mentees
 - Gain hands-on experience contributing to real-world open source projects
 - Learn industry-standard infrastructure, tooling, and best practices
 - Make meaningful contributions through code, documentation, or research
@@ -29,11 +29,22 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 - Expand your professional network within the PQCA and broader open source community
 - Showcase your work and raise your profile through presentations, blogs, and events
 
-### For Mentors
+### Mentee Resources
+- [Keys to a Successful Mentorship](https://docs.linuxfoundation.org/lfx/mentorship/mentee-guide/what-makes-a-good-mentee)
+- [Getting Started Guide](https://docs.linuxfoundation.org/lfx/mentorship/mentee-guide/start-the-journey)
+- [Evaluation Process](https://docs.linuxfoundation.org/lfx/mentorship/mentee-guide/how-mentorship-program-works#id-4.-regular-assessments)
+- [Stipend Information](https://docs.linuxfoundation.org/lfx/mentorship/mentee-stipends)
+
+### Benefits for Mentors
 - Share your expertise and passion for open source development
 - Guide and support new contributors in making productive contributions
 - Get additional help addressing project needs in development, research, or documentation
 - Strengthen project sustainability by onboarding and training new talent
+
+### Mentor Resources
+- [What Makes a Good Mentor](https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/getting-started/what-makes-a-good-mentor)
+- [Mentoring Best Practices](https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/mentoring-best-practices)
+- [Mentor Getting Started Guide](https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/start-mentoring)
 
 ---
 
@@ -41,13 +52,13 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 ## 2026 Summer Mentorship Timeline
 
 ### CALL FOR MENTORS
-- February 2 - March 13: Community members submit mentorship project proposals
-- March 16 - March 27: Mentorship project proposal review by Technical Advisory Council (mentors or proposal submitters may be asked to clarify or address questions raised by the TAC)
+- **February 2 - March 13**: Community members submit mentorship project proposals
+- **March 16 - March 27**: Mentorship project proposal review by Technical Advisory Council (mentors or proposal submitters may be asked to clarify or address questions raised by the TAC)
 
 ### APPLICATION PROCESS
-- March 30 - May 8: Mentee application period on [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/)
-- May 11 - May 22: Mentee application review and applicant interview
-- May 25 - May 29: Selected mentee notifications
+- **March 30 - May 8**: Mentee application period on [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/)
+- **May 11 - May 22**: Mentee application review and applicant interview
+- **May 25 - May 29**: Selected mentee notifications
 
 ---
 
@@ -59,7 +70,7 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 | Project Working Period           | June 8 – August 28    | ~30 hours/week expected            |
 | Midterm Evaluation     | July 13–17            | Mentors to submit evaluations            |
 | Final Evaluation | August 24–28           | Mentors to submit evaluations            |
-| Blog Post Submission | August 28 - September 11          | Mentees and/or mentors to submit blog post about experience         |
+| Blog Post Submission | August 28 - September 11             | We ask that all mentees showcase their contributions through a blog post on the PQCA website at the end of the mentorship.         |
 
 > *Note: Program dates are subject to change.*
 
