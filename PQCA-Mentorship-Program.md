@@ -45,6 +45,7 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 - [What Makes a Good Mentor](https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/getting-started/what-makes-a-good-mentor)
 - [Mentoring Best Practices](https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/mentoring-best-practices)
 - [Mentor Getting Started Guide](https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/start-mentoring)
+- **[Submit a Mentorship Project Proposal](https://github.com/PQCA/TAC/issues/new?template=propose-a-mentorship-project.yml)**
 
 ---
 
@@ -52,7 +53,7 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 ## 2026 Summer Mentorship Timeline
 
 ### CALL FOR MENTORS
-- **February 2 - March 13**: Community members submit mentorship project proposals
+- **February 2 - March 13**: Community members submit [mentorship project proposals](https://github.com/PQCA/TAC/issues/new?template=propose-a-mentorship-project.yml)
 - **March 16 - March 27**: Mentorship project proposal review by Technical Advisory Council (mentors or proposal submitters may be asked to clarify or address questions raised by the TAC)
 
 ### APPLICATION PROCESS
