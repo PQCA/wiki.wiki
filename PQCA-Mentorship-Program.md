@@ -85,9 +85,6 @@ Eligible mentees may receive a stipend, calculated using a [tiered structure](ht
 
 ---
 ## Past Mentorships
-**2026 Winter Mentorship Project _(currently in progress)_:**
-- [mldsa-native and mlkem-native](https://mentorship.lfx.linuxfoundation.org/project/4c012eae-8e43-46d3-a27b-6805dcc4e261)
-
 **2025 Fall Mentorship Projects:**
 - [Contributing to the first stable release of mldsa-native](https://mentorship.lfx.linuxfoundation.org/project/4202ff8f-c683-497b-8d06-d801d02943f0) - [Read Mentee Blog Post](https://pqca.org/blog/2026/lfx-mentorship-contributing-to-the-first-release-of-mldsa-native/)
 - [Enhancing Constant-Time Analysis Tooling in liboqs](https://mentorship.lfx.linuxfoundation.org/project/aad7822e-9ae8-402d-aeb0-2663a6bd8039)
