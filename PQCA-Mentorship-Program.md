@@ -53,13 +53,13 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 ## 2026 Summer Mentorship Timeline
 
 ### CALL FOR MENTORS
-- **February 2 - March 13**: Community members submit [mentorship project proposals](https://github.com/PQCA/TAC/issues/new?template=propose-a-mentorship-project.yml)
-- **March 16 - March 27**: Mentorship project proposal review by Technical Advisory Council (mentors or proposal submitters may be asked to clarify or address questions raised by the TAC)
+- **February 2 - April 17**: Community members submit [mentorship project proposals](https://github.com/PQCA/TAC/issues/new?template=propose-a-mentorship-project.yml)
+- **April 20 - April 24**: Mentorship project proposal review by Technical Advisory Council (mentors or proposal submitters may be asked to clarify or address questions raised by the TAC)
 
 ### APPLICATION PROCESS
-- **March 30 - May 8**: Mentee application period on [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/)
-- **May 11 - May 22**: Mentee application review and applicant interview
-- **May 25 - May 29**: Selected mentee notifications
+- **April 27 - May 22**: Mentee application period on [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/)
+- **May 25 - May 28**: Mentee application review and applicant interview
+- **May 29**: Selected mentee notifications
 
 ---
 
