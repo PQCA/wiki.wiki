@@ -18,7 +18,7 @@ Have a look at the [Project Lifecycle](https://github.com/PQCA/TAC/blob/gh-pages
 |<a href="https://github.com/cbomkit"> <img src="https://github.com/user-attachments/assets/07fdbeb2-3ffe-481b-85db-59e6a294f820" width="100"/> </a> <br> <a href="https://github.com/cbomkit"> <strong>CBOMkit</strong> </a> | Cryptographic Bills of Materials (CBOMs) extend the concept of a Software Bill of Materials (SBOM) by providing a standardized, machine-readable format for cataloging cryptographic assets—including algorithms, protocols, certificates, keys, tokens, secrets, and passwords—and their dependencies. This enables automated reasoning about cryptographic usage and supports policy-based compliance checks. The objective of the project is to develop and further advance tools for creating and analyzing CBOMs to support the acceptance and adoption of the concept. <br><br> The CBOMkit Technical Steering Committee (TSC) Meeting is open to the community & meets every other Tuesday from 7:00 AM - 8:00 AM Pacific Time. <br><br> **[Join the Meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/98725376446?password=d52eaea9-8b4c-4f95-835c-9025825fe1b5)** | |
 
 # **Host your project**
-PQCA provides a neutral home and wants to engage and host various technical projects to support its objectives. **Contact Us at membership@pqca.org**.
+PQCA provides a neutral home and wants to engage and host various technical projects to support its objectives. **Contact Us at support@pqca.org**.
 
 # Want to know more?
 - [PQCA Website](https://pqca.org/)
