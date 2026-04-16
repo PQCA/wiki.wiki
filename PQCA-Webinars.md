@@ -2,7 +2,7 @@
 
 [**Submit a Webinar Proposal**](https://form.asana.com/?k=CZt-jGD_z2Pi5Z_BJRX8_g&d=9283783873717)**:** Have something to share? We welcome contributions from across the PQC community.
 
-**View Past Webinars on our [Website](https://pqca.org/webinars) and [YouTube page](https://www.youtube.com/playlist?list=PLQCe2PZ666o6fbQtRqpV5X8lbvPlPY0Hu).
+**View Past Webinars** on our [website](https://pqca.org/webinars) and [YouTube page](https://www.youtube.com/playlist?list=PLQCe2PZ666o6fbQtRqpV5X8lbvPlPY0Hu).
 
 ## **Purpose & Scope**  
 The Post-Quantum Cryptography Alliance (PQCA) addresses the security challenges posed by quantum computing by delivering high-assurance implementations of standardized post-quantum algorithms and advancing standardization and prototyping of emerging ones.
