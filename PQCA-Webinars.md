@@ -18,7 +18,7 @@ Typical format (although we welcome alternative formats if desired):
 * 45 minutes: Presentation or demo  
 * 10 minutes: Audience Q\&A
 
-Webinars are streamed live on PQCA’s [YouTube](https://www.youtube.com/@PQCAorg) and [LinkedIn](https://www.linkedin.com/company/post-quantum-cryptography-alliance) pages, and recordings are added to the [PQCA website](http://pqca.org) and Webinars YouTube playlist. Speakers are encouraged to help promote their session via social media.
+Webinars are streamed live on PQCA’s [YouTube](https://www.youtube.com/@PQCAorg) and [LinkedIn](https://www.linkedin.com/company/post-quantum-cryptography-alliance) pages, and recordings are added to the [PQCA website](https://pqca.org/webinars) and [Webinars YouTube playlist](https://www.youtube.com/playlist?list=PLQCe2PZ666o6fbQtRqpV5X8lbvPlPY0Hu). Speakers are encouraged to help promote their session via social media.
 
 ---
 
@@ -99,6 +99,6 @@ Have something to share? Submit your proposal through the [PQCA Marketing Submis
 
 We are always accepting new submissions and will contact you to confirm details and schedule your session. All submissions will be reviewed by the **PQCA Content Review Team**, who may suggest edits. Final approval is at PQCA’s discretion.
 
-**Questions?** Reach out to [marketing@pqca.org](mailto:marketing@pqca.org). 
+**Questions?** Reach out to [support@pqca.org](mailto:support@pqca.org). 
 
 ---
