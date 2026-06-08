@@ -49,6 +49,10 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 
 ---
 
+## 2026 Mentorship Project
+- [Extending language and library support in CBOMkit](https://mentorship.lfx.linuxfoundation.org/project/bdbecf7d-baaa-4adc-98a0-2ecbb4e8f05c) 
+
+---
 
 ## 2026 Summer Mentorship Timeline
 
@@ -57,9 +61,9 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 - **April 20 - April 24**: Mentorship project proposal review by Technical Advisory Council (mentors or proposal submitters may be asked to clarify or address questions raised by the TAC)
 
 ### APPLICATION PROCESS
-- **April 27 - May 22**: Mentee application period on [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/)
-- **May 25 - May 28**: Mentee application review and applicant interview
-- **May 29**: Selected mentee notifications
+- **March 30 - May 22**: Mentee application period on [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/)
+- **May 25 - June 12**: Mentee application review and applicant interview
+- **June 15 - 19**: Selected mentee notification
 
 ---
 
@@ -67,11 +71,11 @@ This program plays a key role in onboarding new talent, supporting PQCA projects
 
 | **Phase**                            | **Dates**                | **Details**                            |
 | ---------------------------------- | ------------------------ | ------------------------------------- |
-| Onboarding with Mentor            | June 1–5            | Review materials & develop project plan |
-| Project Working Period           | June 8 – August 28    | ~30 hours/week expected            |
-| Midterm Evaluation     | July 13–17            | Mentors to submit evaluations            |
-| Final Evaluation | August 24–28           | Mentors to submit evaluations            |
-| Blog Post Submission | August 28 - September 11             | We ask that all mentees showcase their contributions through a blog post on the PQCA website at the end of the mentorship.         |
+| Onboarding with Mentor            | June 22 - 26          | Review materials & develop project plan |
+| Project Working Period           | June 29 – September 18    | ~30 hours/week expected            |
+| Midterm Evaluation     | August 3 - 7          | Mentors to submit evaluations            |
+| Final Evaluation | September 14 - 18         | Mentors to submit evaluations            |
+| Blog Post Submission | September 21 - October 2             | We ask that all mentees showcase their contributions through a blog post on the PQCA website at the end of the mentorship.         |
 
 > *Note: Program dates are subject to change.*
 
