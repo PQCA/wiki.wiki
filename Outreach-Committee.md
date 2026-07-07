@@ -19,7 +19,8 @@
 
 | Date | Slides | Recording | Notes |
 | ----- | ----- | ----- | ----- |
-| Wednesday, July 1, 2026 |  |  | Next Meeting |
+| Wednesday, September 2, 2026 |  |  | Next Meeting |
+| Wednesday, July 1, 2026 |[**View Slides**](https://drive.google.com/file/d/1YJ5fdLCrQuoOAYquPgl__-LxxbcJZHvW/view?usp=sharing)|  | |
 | Wednesday, May 6, 2026 |[**View Slides**](https://drive.google.com/file/d/1XfGET45rTifrTPqBn3jASj6Z7B6lIETk/view?usp=sharing) | [**View Recording**](https://zoom.us/rec/share/XrwrNzxD2evSK6FS9nh2h0XmYCcFUDmhGCydn8cnK7jZHnIqYM_rL2DS3smiYlGU.Wg0qeAmud9NFtfbZ) | [**AI Meeting Summary**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92453011007-1778086800000/summaries?password=44deba67-0c38-4ec4-b74e-3ba80e18a503)  |
 | Wednesday, March 4, 2026 |[**View Slides**](https://drive.google.com/file/d/1LcJwHI9nilvHYbAJ-pd9NVEjctQsUSVd/view?usp=sharing) |
 | Wednesday, February 4, 2026 |[**View Slides**](https://drive.google.com/file/d/1yU-4jYoKkyt8g0rNzDp-AYAiuBGJ1_xn/view?usp=sharing) | [**View Recording**](https://zoom.us/rec/share/QLXjKIbQZpCk_fo4nOtFagWtLKbjXJkVW_KUM65ecLWCBvnN2PUxpm-3lWO9w5v5.f9mT8s80OPULQurN) | [**AI Meeting Summary**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92453011007-1770228000000/summaries?password=11b59465-806e-425c-a254-1123435d6f9a)  |
