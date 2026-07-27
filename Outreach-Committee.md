@@ -1,8 +1,7 @@
 # **Outreach Committee Meetings**
 
- 
+ No future Outreach Committee Meetings are scheduled at this time. View past meeting recordings below.
 
-* [**Join the meeting**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92453011007?password=626051d6-2291-447a-ba8d-86f1e761496f) - > 1st Wednesday of every other month at 10:00am PT. This meeting is open to the public.
 * Subscribe to the [**Outreach Committee Mailing List**](https://lists.pqca.org/g/outreach-committee)
 * View the PQCA [**Community Calendar**](https://pqca.org/calendar/)  
 * Connect with us on [**Discord**](https://discord.pqca.org/)
@@ -19,7 +18,6 @@
 
 | Date | Slides | Recording | Notes |
 | ----- | ----- | ----- | ----- |
-| Wednesday, September 2, 2026 |  |  | Next Meeting |
 | Wednesday, July 1, 2026 |[**View Slides**](https://drive.google.com/file/d/1YJ5fdLCrQuoOAYquPgl__-LxxbcJZHvW/view?usp=sharing)|  | |
 | Wednesday, May 6, 2026 |[**View Slides**](https://drive.google.com/file/d/1XfGET45rTifrTPqBn3jASj6Z7B6lIETk/view?usp=sharing) | [**View Recording**](https://zoom.us/rec/share/XrwrNzxD2evSK6FS9nh2h0XmYCcFUDmhGCydn8cnK7jZHnIqYM_rL2DS3smiYlGU.Wg0qeAmud9NFtfbZ) | [**AI Meeting Summary**](https://zoom-lfx.platform.linuxfoundation.org/meeting/92453011007-1778086800000/summaries?password=44deba67-0c38-4ec4-b74e-3ba80e18a503)  |
 | Wednesday, March 4, 2026 |[**View Slides**](https://drive.google.com/file/d/1LcJwHI9nilvHYbAJ-pd9NVEjctQsUSVd/view?usp=sharing) |
